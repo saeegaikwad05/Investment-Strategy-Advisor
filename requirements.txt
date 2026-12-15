@@ -1,0 +1,1 @@
+Flask>=3.0\npandas>=2.0\nnumpy>=1.26\nscikit-learn>=1.4\nplotly>=5.20\n
